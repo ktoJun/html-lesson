@@ -1,0 +1,83 @@
+/*見出しのテキスト*/
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;/*
+    background-image: url("images/bgimage/bgimg.jpeg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: contain;*/
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+h1, #oshi-title, #anime-title {
+    color: rgb(49, 0, 13);
+    text-align: center;
+    font-weight: bold;
+    line-height: 0.8;
+    letter-spacing: 1.2rem;
+}
+
+.highlight {
+    color: red;
+    font-size: 2rem;
+    font-family: "Yu Mincho", "YuMincho";
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: gray;
+}
+
+h2::before {
+    content: "☘ ";
+}
+
+h2::after {
+    content: " :";
+}
+
+input[type="text"] {
+    color: darkblue;
+}
+
+#hp-icon {
+    width: 25%;
+    border: 2px dotted blue;
+    padding: 0.4rem; /*↑←↓→*/
+    margin: 2.0rem;
+    box-sizing: border-box;
+}
+
+#chiikawa img {
+    border: 2px solid blue;
+    padding: 1.2rem;
+    width: 10%;
+    height: 10%;
+    background-color: darkgray;
+}
+
+#chiikawa-img-container {
+    display: flex;
+    justify-content: space-between;
+    /*flex-direction: column;*/
+}
+
+
+#thumbnail-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+#thumbnail-container img {
+    width: 100%;
+}

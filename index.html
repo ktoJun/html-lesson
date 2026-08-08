@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JunnのHP</title>
+    <link rel="stylesheet" href="base.css">
 </head>
 <body>
     <header>
@@ -11,17 +12,18 @@
 
     </header>
 
+
     <main>
         <!--Main-->
-        <div>
+        <section>
             <h1>Junn's HomePage</h1>
 
-            <h2>Self Introduce:</h2>
-            <p>The guy who started to study about <span style="color:#090">programming's</span> basics on 2026</p>
-            <img src="SnoopyLaughing.png" alt="Snoopy's_GIF" width="200px">
-        </div>
+            <h2>Self Introduce</h2>
+            <p>The guy who started to study about <span class="highlight">programming's</span> basics on 2026</p>
+            <img src="images/others/SnoopyLaughing.png" alt="Snoopy's_GIF" id="hp-icon">
+        </section>
 
-        <div>
+        <section>
             <table>
                 <tr>
                     <th>No.</th>
@@ -55,47 +57,67 @@
                     <td>Kanto</td>
                 </tr>
             </table>
-        </div>
+        </section>
         
-        <div>
-            <h2>Things that I already in study:</h2>
-            <p>Github; Git; Visual Studio Code; Html</p>
-            <video src="SnoopySleeping.mp4" width="800px" controls></video>
-        </div>
-        
-        <div>
-            <p>CHIIKAWA AND HIS FRIENDS♡</p>
-            <ul>
-                <li>Hachiware</li>
-                <li>Usagi</li>
-                <li>Rakko-Senpai</li>
-            </ul>
-        </div>
+        <section>
+            <div>
+                <br>
+                <label for="name">名前</label>
+                <input type="text" id="name">
+                <br>
+            </div>
+            <div>   
+                <label for="registered">登録済み</label>
+                <input type="checkbox" id="registered">
+                <br>
+            </div>
+            <div>
+                <label for="pokemon">Pokemon選択</label>
+                <select id="pokemon">
+                    <option>No.</option>
+                    <option>Name</option>
+                    <option>Type</option>
+                    <option>Region</option>
+                </select>
+                <br>
+            </div>
+            <div>
+                <input type="button" value="送信">
+            </div>
+        </section>
 
-        <div>
-            <label for="name">名前</label>
-            <input type="text" id="name">
-            <br>
-        </div>
-        <div>   
-            <label for="registered">登録済み</label>
-            <input type="checkbox" id="registered">
-            <br>
-        </div>
-        <div>
-            <label for="pokemon">Pokemon選択</label>
-            <select id="pokemon">
-                <option>No.</option>
-                <option>Name</option>
-                <option>Type</option>
-                <option>Region</option>
-            </select>
-            <br>
-        </div>
-        <div>
-            <input type="button" value="送信">
-        </div>
+
+        <section>
+            <h2>Things that I already in study</h2>
+            <p><span class="highlight">Github; Git; Visual Studio Code; HTML</span></p>
+            <video src="videos/SnoopySleeping.mp4" controls></video>
+        </sec>
+        
+        <section id="chiikawa">
+            <p id="oshi-title">CHIIKAWA AND HIS FRIENDS♡</p>
+            <div id="chiikawa-img-container">
+                <img src="images/chiikawa/01chiikawa.png"   alt="chiikawa">
+                <img src="images/chiikawa/02hachiware.png"  alt="hachiware">
+                <img src="images/chiikawa/03usagi.png"      alt="usagi">
+                <img src="images/chiikawa/04momonga.png"    alt="momonga">
+            </div>
+            <br><br><br>
+        </section>
+
+        <section id="anime">
+            <p id="anime-title">MY FAVORITE ANIME</p>
+            <div id="thumbnail-container">
+                <img src="images/eiga/eiga-anohana.jpg"     alt="anohana">
+                <img src="images/eiga/eiga-chiikawa.jpg"    alt="chiikawa">
+                <img src="images/eiga/eiga-hyakuemu.jpg"    alt="hyakuemu">
+                <img src="images/eiga/eiga-nakineko.jpg"    alt="nakineko">
+                <img src="images/eiga/eiga-onepiece2008.jpg"    alt="op08">
+                <img src="images/eiga/eiga-thewildrobot.jpg"    alt="twr">
+            </div>
+        </section>
+
     </main>
+
 
     <footer>
         <!--Footer-->
@@ -103,7 +125,7 @@
             <a href="https://mojinomori.com/">MojinoMori</a>
             <br>
             <a href="https://mojinomori.com/">
-                <img src="poorkawa.png" alt="Azarashi" width="100px">
+                <img src="images/others/poorkawa.png" alt="Azarashi" width="100px">
             </a>
         </div>
     </footer>   
